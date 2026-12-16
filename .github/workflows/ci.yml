@@ -11,7 +11,7 @@ jobs:
       contents: read
     steps:
       - uses: actions/checkout@v7.0.1
-      - uses: haskell-actions/setup@v2.12.1
+      - uses: haskell-actions/setup@v2.13.0
         with:
           ghc-version: '9.14.1'
       - run: cabal test
